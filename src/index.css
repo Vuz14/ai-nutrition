@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #06b6d4;
+  --primary-dark: #0891b2;
+  --primary-light: #cffafe;
+  --secondary: #3b82f6;
+  --accent: #f97316;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --background: #ffffff;
+  --surface: #f9fafb;
+  --surface-alt: #f3f4f6;
+  --foreground: #1f2937;
+  --foreground-muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
+
+button {
+  @apply transition-all;
+}

@@ -1,0 +1,35 @@
+# ---- ENV ----
+.env
+*.env
+env.local
+backend/.env
+
+# ---- Python cache ----
+__pycache__/
+*.pyc
+
+# ---- Node/Next.js ----
+node_modules/
+.next/
+.vercel/
+dist/
+out/
+npm-debug.log*
+yarn-error.log*
+
+# ---- Python venv ----
+.venv/
+venv/
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- IDE ----
+.vscode/
+.idea/
+
+# ---- Generated files ----
+*.sqlite3
+*.db
+backend/database/*.db
